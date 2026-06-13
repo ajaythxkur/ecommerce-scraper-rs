@@ -1,0 +1,12 @@
+[package]
+name = "ecommerce-scraping-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.1", features = ["derive"] }
+csv = "1.4.0"
+serde = { version = "1.0.228", features = ["derive"] }
+thirtyfour = "0.37.1"
+tokio = { version = "1.52.3", features = ["full"] }
+url = "2.5.8"
